@@ -20,10 +20,10 @@
   "homepage": "https://github.com/infinitered/reactotron#readme",
   "scripts": {
     "compile": "tsc",
-    "start": "node init && electron-webpack dev",
+    "start": "electron-webpack dev",
     "clean": "rimraf ./dist",
-    "build": "node init && electron-webpack",
-    "build:release": "node init && node scripts/build.release.js",
+    "build": "electron-webpack",
+    "build:release": "node scripts/build.release.js",
     "release:artifacts": "node scripts/release.artifacts.js",
     "test": "jest",
     "test:watch": "jest --watch",
@@ -32,7 +32,7 @@
     "format:write": "yarn format --write",
     "lint": "eslint 'src/**/**.{ts,tsx}'",
     "storybook": "start-storybook -p 6006",
-    "build-storybook": "node init && build-storybook",
+    "build-storybook": "build-storybook",
     "typecheck": "tsc --noEmit",
     "ci:test": "yarn test --runInBand"
   },

@@ -1,3 +1,4 @@
+.vscode
 jsconfig.json
 
 # Logs
@@ -66,4 +67,3 @@ TODO
 !.yarn/sdks
 !.yarn/versions
 .nx/cache
-config.bat

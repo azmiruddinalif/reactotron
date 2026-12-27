@@ -19,12 +19,12 @@
     "default": "./dist/index.js"
   },
   "scripts": {
-    "start": "node init && start-storybook -p 6006",
+    "start": "start-storybook -p 6006",
     "prebuild": "yarn clean",
-    "build": "node init && yarn tsc && yarn compile",
+    "build": "yarn tsc && yarn compile",
     "prebuild:dev": "yarn clean",
-    "build:dev": "node init && yarn tsc && yarn compile:dev",
-    "build-storybook": "node init && build-storybook",
+    "build:dev": "yarn tsc && yarn compile:dev",
+    "build-storybook": "build-storybook",
     "clean": "rimraf ./dist",
     "lint": "eslint src --ext .ts,.tsx",
     "test": "jest",
